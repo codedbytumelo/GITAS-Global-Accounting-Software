@@ -1,0 +1,20 @@
+$TTL 3600
+@   IN  SOA ns.dns1.co.za. admin.globalinnoaccsoftware.com. (
+        2025091201 ; Serial
+        3600       ; Refresh (1 hour)
+        1800       ; Retry (30 minutes)
+        1209600    ; Expire (2 weeks)
+        3600       ; Minimum (1 hour)
+)
+; Nameservers
+    IN  NS  ns.dns1.co.za.
+    IN  NS  ns.dns2.co.za.
+    IN  NS  ns.other1.co.za.
+    IN  NS  ns.other2.co.za.
+
+; Replace with your Afrihost server IP
+@       IN  A   YOUR_AFRIHOST_SERVER_IP
+www     IN  A   YOUR_AFRIHOST_SERVER_IP
+
+; Optional CNAME for www
+www     IN  CNAME   globalinnoaccsoftware.com.
